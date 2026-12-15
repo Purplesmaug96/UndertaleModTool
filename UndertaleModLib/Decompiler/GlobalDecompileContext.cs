@@ -34,7 +34,7 @@ public class GlobalDecompileContext : IGameContext
     /// Can be set to change the optimization behavior of compilation. Should be set before compilation begins,
     /// and should not be modified during compilation.
     /// </remarks>
-    public CompilerOptimizationLevel OptimizationLevel { get; set; } = CompilerOptimizationLevel.GameMaker;
+    public CompilerOptimizationLevel OptimizationLevel { get; set; } = CompilerOptimizationLevel.Default;
 
     public bool UsingGMLv2 => Data?.IsVersionAtLeast(2, 3) ?? false;
     public bool Bytecode14OrLower => (Data?.GeneralInfo?.BytecodeVersion ?? 15) <= 14;

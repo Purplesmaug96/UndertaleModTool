@@ -40,7 +40,7 @@ namespace UndertaleModTool
         {
             Settings.Instance.DecompilerSettings.RestoreDefaults();
             Settings.Instance.InstanceIdPrefix = Settings.DefaultInstanceIdPrefix;
-            Settings.Instance.OptimizationLevel = CompilerOptimizationLevel.GameMaker;
+            Settings.Instance.OptimizationLevel = CompilerOptimizationLevel.Default;
 
             // Force all bindings to be updated
             DataContext = null;
@@ -83,7 +83,7 @@ namespace UndertaleModTool
             }
             return level switch
             {
-                CompilerOptimizationLevel.GameMaker => "GameMaker (default)",
+                CompilerOptimizationLevel.Default => "Default",
                 CompilerOptimizationLevel.Safe => "Safe",
                 CompilerOptimizationLevel.Experimental => "Experimental",
                 _ => throw new Exception("Unknown optimization level")

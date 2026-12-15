@@ -61,7 +61,7 @@ namespace UndertaleModTool
         /// <summary>
         /// Level of code optimization to apply when compiling GML code.
         /// </summary>
-        public CompilerOptimizationLevel OptimizationLevel { get; set; } = CompilerOptimizationLevel.GameMaker;
+        public CompilerOptimizationLevel OptimizationLevel { get; set; } = CompilerOptimizationLevel.Default;
 
         public static Settings Instance { get; private set; }
 
